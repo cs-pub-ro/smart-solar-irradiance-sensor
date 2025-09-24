@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP HCM1A4020V2-4R7-R
+D Fixed Inductors IND MP 4.7uH 3A 2 PADS SMT
+K
+F https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-hcm1a4020v2-automotive-power-inductor-data-sheet.pdf
+$ENDCMP
+#
+#End Doc Library

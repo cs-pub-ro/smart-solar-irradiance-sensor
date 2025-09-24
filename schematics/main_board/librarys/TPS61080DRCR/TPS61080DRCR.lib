@@ -1,0 +1,36 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model TPS61080DRCR
+#/755366/121426/2.50/15/3/Integrated Circuit
+DEF TPS61080DRCR IC 0 30 Y Y 1 F N
+F0 "IC" 1050 600 50 H V L CNN
+F1 "TPS61080DRCR" 1050 500 50 H V L CNN
+F2 "TPS61080DRCR" 1050 400 50 H I L CNN
+F3 "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Ftps61080" 1050 300 50 H I L CNN
+F4 "27V, 500mA switch, 1.2MHz Boost Converter with integrated power diode" 1050 200 50 H I L CNN "Description"
+F5 "1" 1050 100 50 H I L CNN "Height"
+F6 "595-TPS61080DRCR" 1050 0 50 H I L CNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS61080DRCR?qs=M7j6iwOUn9zmsmCt%252BJmJDQ%3D%3D" 1050 -100 50 H I L CNN "Mouser Price/Stock"
+F8 "Texas Instruments" 1050 -200 50 H I L CNN "Manufacturer_Name"
+F9 "TPS61080DRCR" 1050 -300 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X L 1 0 0 200 R 50 50 0 0 P
+X VIN 2 0 -100 200 R 50 50 0 0 P
+X SS 3 0 -200 200 R 50 50 0 0 P
+X GND 4 0 -300 200 R 50 50 0 0 P
+X FB 5 0 -400 200 R 50 50 0 0 P
+X EN 6 1200 -400 200 L 50 50 0 0 P
+X FSW 7 1200 -300 200 L 50 50 0 0 P
+X PGND 8 1200 -200 200 L 50 50 0 0 P
+X OUT 9 1200 -100 200 L 50 50 0 0 P
+X SW 10 1200 0 200 L 50 50 0 0 P
+X EP_1 11 600 600 200 D 50 50 0 0 P
+X EP_2 12 500 600 200 D 50 50 0 0 P
+X EP_3 13 700 600 200 D 50 50 0 0 P
+X EP_4 14 600 -1000 200 U 50 50 0 0 P
+X EP_5 15 500 -1000 200 U 50 50 0 0 P
+P 5 0 1 6 200 400 1000 400 1000 -800 200 -800 200 400 N
+ENDDRAW
+ENDDEF
+#
+#End Library

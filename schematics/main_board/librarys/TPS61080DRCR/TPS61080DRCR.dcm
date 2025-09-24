@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TPS61080DRCR
+D 27V, 500mA switch, 1.2MHz Boost Converter with integrated power diode
+K
+F https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Ftps61080
+$ENDCMP
+#
+#End Doc Library

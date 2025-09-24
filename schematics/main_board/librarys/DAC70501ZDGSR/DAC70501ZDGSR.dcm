@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP DAC70501ZDGSR
+D True 14-bit, 1-ch, SPI/I2C, voltage-output DAC in WSON package with precision internal reference
+K
+F https://www.ti.com/lit/ds/symlink/dac70501.pdf?ts=1628263621662&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DDAC70501ZDGSR
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,7 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Xbee")(type "KiCad")(uri "${KIPRJMOD}/librarys/Xbee")(options "")(descr ""))
+  (lib (name "TPS61080DRCR")(type "KiCad")(uri "${KIPRJMOD}/librarys/TPS61080DRCR")(options "")(descr ""))
+  (lib (name "LIB_HCM1A4020V2-4R7-R")(type "KiCad")(uri "${KIPRJMOD}/librarys/LIB_HCM1A4020V2-4R7-R")(options "")(descr ""))
+  (lib (name "STPST2H100UF")(type "KiCad")(uri "${KIPRJMOD}/librarys/STPST2H100UF")(options "")(descr ""))
+)

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ADS131A04IPBS
+D 24-bit 128-kSPS 4-channel simultaneous-sampling delta-sigma ADC
+K
+F http://www.ti.com/lit/gpn/ADS131A04
+$ENDCMP
+#
+#End Doc Library
